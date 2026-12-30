@@ -1,0 +1,31 @@
+{
+  "title": "Age-Independent Bidirectional Immunometabolic Remodeling and a Frozen 7-Gene Whole-Blood Signature for Pediatric Respiratory Syncytial Virus Severity Stratification: Reproducible Analysis Pipeline",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Chao, Dongfeng",
+      "affiliation": "Clinical Research Center for Integrated Chinese and Western Medicine in Gynecological & Pediatric Diseases, Institute of Maternal and Child Health, Wuhan Children's Hospital (Wuhan Maternal and Child Healthcare Hospital), Tongji Medical College, Huazhong University of Science & Technology, Wuhan, China"
+    },
+    {
+      "name": "Chen, Yuhang",
+      "affiliation": "Clinical Research Center for Integrated Chinese and Western Medicine in Gynecological & Pediatric Diseases, Institute of Maternal and Child Health, Wuhan Children's Hospital (Wuhan Maternal and Child Healthcare Hospital), Tongji Medical College, Huazhong University of Science & Technology, Wuhan, China"
+    },
+    {
+      "name": "Zhang, Yuesheng",
+      "affiliation": "Clinical Research Center for Integrated Chinese and Western Medicine in Gynecological & Pediatric Diseases, Institute of Maternal and Child Health, Wuhan Children's Hospital (Wuhan Maternal and Child Healthcare Hospital), Tongji Medical College, Huazhong University of Science & Technology, Wuhan, China"
+    },
+    {
+      "name": "Xiong, Xiaoli",
+      "affiliation": "Clinical Research Center for Integrated Chinese and Western Medicine in Gynecological & Pediatric Diseases, Institute of Maternal and Child Health, Wuhan Children's Hospital (Wuhan Maternal and Child Healthcare Hospital), Tongji Medical College, Huazhong University of Science & Technology, Wuhan, China"
+    }
+  ],
+  "keywords": [
+    "respiratory syncytial virus",
+    "pediatric bronchiolitis",
+    "whole-blood transcriptomics",
+    "machine learning",
+    "SHAP interpretability",
+    "reproducible bioinformatics"
+  ]
+}

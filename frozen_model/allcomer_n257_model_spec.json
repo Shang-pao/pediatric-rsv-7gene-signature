@@ -1,0 +1,23 @@
+{
+  "model_version": "RSV_SevPanel_v1.0_allcomer_n257_sensitivity",
+  "task": "Severe_n54_vs_MildPlusMod_n203",
+  "panel_genes": [
+    "RETN",
+    "RTN3",
+    "EOMES",
+    "ARG1",
+    "RORA",
+    "HP",
+    "IL1R2"
+  ],
+  "intercept": -0.47559857558362395,
+  "coefficients_standardized": {
+    "RETN": 0.38215702202116125,
+    "RTN3": 0.32723724236706075,
+    "EOMES": -0.4857789634542189,
+    "ARG1": 0.3809551276908522,
+    "RORA": -0.3724084602344556,
+    "HP": -0.1798686963664004,
+    "IL1R2": 0.03499577276104315
+  }
+}

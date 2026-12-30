@@ -1,0 +1,45 @@
+{
+  "model_version": "RSV_SevPanel_v1.0_frozen_stage14",
+  "algorithm": "L2_Ridge_LogReg",
+  "discovery_cohort": "GSE246622_acute_Severe_vs_Mild_n141",
+  "seed": 42,
+  "panel_genes": [
+    "RETN",
+    "RTN3",
+    "EOMES",
+    "ARG1",
+    "RORA",
+    "HP",
+    "IL1R2"
+  ],
+  "intercept": -0.19377053926997892,
+  "coefficients_standardized": {
+    "RETN": 0.594486450965321,
+    "RTN3": 0.46223960657024443,
+    "EOMES": -0.4235748328644517,
+    "ARG1": 0.36833638220349724,
+    "RORA": -0.4976843543964472,
+    "HP": 0.22301342682658773,
+    "IL1R2": 0.2164001767913125
+  },
+  "discovery_scaler_mean": {
+    "RETN": 7.867234624964538,
+    "RTN3": 10.169160429914896,
+    "EOMES": 8.748713072709219,
+    "ARG1": 8.18027435385816,
+    "RORA": 9.091287302872342,
+    "HP": 7.143350766283689,
+    "IL1R2": 7.988142339858154
+  },
+  "discovery_scaler_sd": {
+    "RETN": 1.70218134656244,
+    "RTN3": 0.6582645659874804,
+    "EOMES": 0.9635151043212261,
+    "ARG1": 1.0733349363418396,
+    "RORA": 0.5870138133453091,
+    "HP": 1.8045421627212053,
+    "IL1R2": 1.2730830813557723
+  },
+  "oof_youden_threshold": 0.6120791457808606,
+  "cross_platform_rule": "Apply gene-wise Z-score within each independent external platform/cohort (unsupervised, zero label usage) then compute linear predictor logit = intercept + sum(coef_i * Z_i) and probability = sigmoid(logit)."
+}
